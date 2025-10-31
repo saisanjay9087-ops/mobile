@@ -133,4 +133,9 @@ public class MobileController {
 	public List<MobileEntity> getmaximum() {
 		return ms.getmaximum();
 	}
+	@GetMapping("/sai")
+	public String getName() {
+		return "sann";
+	}
+	
 }

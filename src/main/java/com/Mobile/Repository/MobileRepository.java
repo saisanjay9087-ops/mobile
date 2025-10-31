@@ -19,7 +19,7 @@ public interface MobileRepository extends JpaRepository<MobileEntity, Integer> {
 	List<MobileEntity> getm(Integer a);
 
 	@Query(value = "select * from mobiletable where price BETWEEN ?1 and ?2", nativeQuery = true)
-	List<MobileEntity> getm1(Integer a, Integer b);
+	List<MobileEntity> getm1(Integer a, Integer b); 
 
 	@Query(value = "select * from mobiletable where brand=?1", nativeQuery = true)
 	List<MobileEntity> getname(String a);
